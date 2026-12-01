@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.6] - xxxx-xx-xx
 
-- Bumped _appVersion_ for Ignition 8.3.11-rc1.
+- Bumped _appVersion_ for Ignition 8.3.11.
 
 ## [0.2.5] - 2026-10-20
 
